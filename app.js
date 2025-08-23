@@ -671,3 +671,68 @@
 // } else {
 //     alert("Invalid time format. Please enter time between 0000 and 2359.");
 // }
+
+// page17 to 20 arrys and loops
+
+// //1.
+// var studentName = [];
+// //2.
+// var fruite = [Apple , Banana ,orange];
+// //3.
+// var bollen = [true,false];
+// //4
+// var number = [1,2,3,4,5,6,7];
+// //5
+// var mixedArray = [ali , 19 ,true ,null];
+//6
+// var qualifications = [
+//     "SSC",
+//     "HSC",
+//     "BCS",
+//     "BS",
+//     "BCOM",
+//     "MS",
+//     "M. Phil.",
+//     "PhD"
+// ];
+
+// document.write("Qualifications in Pakistan:<br><br>");
+
+// for (var i = 0; i < qualifications.length; i++) {
+//     document.write((i + 1) + ") " + qualifications[i] + "<br />");
+
+//7
+
+// var studentName = ["ali" , "sara" , "zain"];
+// var score = [420, 380, 450];
+// var totalMarks = 500;
+
+// for(var i=0; i<studentName.length;i++){
+//     var percentage = (studentScores[i] / totalMarks) * 100;
+//       document.write(
+//         "Score of " + studentNames[i] + " is " + studentScores[i] +
+//          ". Percentage: " + percentage.toFixed(2) + "%<br />"
+//      );
+// }
+
+//8
+//var cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
+//var selectedCities = cities.slice(1, 4);
+//document.write("Cities List: " + cities.join(", ") + "<br /><br />");
+// document.write("Selected Cities List: " + selectedCities.join(", "));
+
+
+//9
+// var multiArray = [];
+// var multiArray = [[] ,[],[]];
+
+// var marix = [
+//     [1,2,3]
+//     [3,4,5]
+//     [6,7,8]
+// ];
+// //10
+// for (var i = 1; i <= 10; i++) {
+//     console.log(i);
+// }
+
